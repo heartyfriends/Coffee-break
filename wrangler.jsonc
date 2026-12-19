@@ -1,0 +1,6 @@
+{
+  // Use the SAME name as your existing Cloudflare Worker so it updates in place.
+  "name": "coffee-break",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./public" }
+}
